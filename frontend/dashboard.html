@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Stock Dashboard</h2>
+
+    <div>
+      <select id="stockSelect">
+        <option value="GOOG">GOOG</option>
+        <option value="TSLA">TSLA</option>
+        <option value="AMZN">AMZN</option>
+        <option value="META">META</option>
+        <option value="NVDA">NVDA</option>
+      </select>
+      <button onclick="subscribe()">Subscribe</button>
+    </div>
+
+    <h3>Subscribed Stocks</h3>
+    <div id="stocks"></div>
+
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

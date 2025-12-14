@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Stock Broker Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Stock Broker Client Login</h2>
+
+    <input type="email" id="email" placeholder="Enter email" />
+    <button onclick="login()">Login</button>
+
+    <script>
+      function login() {
+        const email = document.getElementById("email").value;
+        if (!email) return alert("Enter email");
+
+        localStorage.setItem("email", email);
+        window.location.href = "dashboard.html";
+      }
+    </script>
+  </body>
+</html>
